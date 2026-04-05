@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.finishSession = exports.submitAnswer = exports.startSession = void 0;
+const app_1 = require("firebase-admin/app");
+const v2_1 = require("firebase-functions/v2");
+const finishSession_1 = require("./handlers/finishSession");
+Object.defineProperty(exports, "finishSession", { enumerable: true, get: function () { return finishSession_1.finishSession; } });
+const startSession_1 = require("./handlers/startSession");
+Object.defineProperty(exports, "startSession", { enumerable: true, get: function () { return startSession_1.startSession; } });
+const submitAnswer_1 = require("./handlers/submitAnswer");
+Object.defineProperty(exports, "submitAnswer", { enumerable: true, get: function () { return submitAnswer_1.submitAnswer; } });
+(0, app_1.initializeApp)();
+(0, v2_1.setGlobalOptions)({ region: "us-central1", maxInstances: 10 });

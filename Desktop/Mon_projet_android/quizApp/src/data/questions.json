@@ -1,0 +1,485 @@
+{
+  "questions": [
+    {
+      "id": "sci_easy_1",
+      "question": "Quelle est la planète la plus proche du Soleil ?",
+      "options": ["Mercure", "Vénus", "Mars", "Terre"],
+      "correctAnswer": "Mercure",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_2",
+      "question": "Combien de pattes a une araignée ?",
+      "options": ["6", "8", "10", "12"],
+      "correctAnswer": "8",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_3",
+      "question": "Quel est le symbole chimique de l'eau ?",
+      "options": ["H2O", "CO2", "O2", "NaCl"],
+      "correctAnswer": "H2O",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_4",
+      "question": "Quel organe pompe le sang dans le corps humain ?",
+      "options": ["Le cœur", "Le foie", "Les poumons", "L'estomac"],
+      "correctAnswer": "Le cœur",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_5",
+      "question": "Quelle est la vitesse de la lumière ?",
+      "options": ["300 000 km/s", "150 000 km/s", "500 000 km/s", "100 000 km/s"],
+      "correctAnswer": "300 000 km/s",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_6",
+      "question": "Quel gaz respirons-nous principalement ?",
+      "options": ["Azote", "Oxygène", "Dioxyde de carbone", "Hydrogène"],
+      "correctAnswer": "Azote",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_7",
+      "question": "Combien de dents a un adulte humain ?",
+      "options": ["32", "28", "30", "26"],
+      "correctAnswer": "32",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_8",
+      "question": "Quel est l'animal le plus rapide du monde ?",
+      "options": ["Le guépard", "Le lion", "L'aigle", "Le requin"],
+      "correctAnswer": "Le guépard",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_9",
+      "question": "Quelle est la température d'ébullition de l'eau ?",
+      "options": ["100°C", "90°C", "110°C", "80°C"],
+      "correctAnswer": "100°C",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_10",
+      "question": "Combien de planètes y a-t-il dans le système solaire ?",
+      "options": ["8", "7", "9", "10"],
+      "correctAnswer": "8",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_11",
+      "question": "Quel est le plus grand mammifère du monde ?",
+      "options": ["La baleine bleue", "L'éléphant", "Le requin baleine", "La girafe"],
+      "correctAnswer": "La baleine bleue",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_12",
+      "question": "Quel est le symbole chimique de l'or ?",
+      "options": ["Au", "Ag", "Fe", "Cu"],
+      "correctAnswer": "Au",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_13",
+      "question": "Combien de chromosomes a un être humain ?",
+      "options": ["46", "23", "48", "44"],
+      "correctAnswer": "46",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_14",
+      "question": "Quel est le plus petit os du corps humain ?",
+      "options": ["L'étrier", "Le marteau", "L'enclume", "La rotule"],
+      "correctAnswer": "L'étrier",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_15",
+      "question": "Quelle planète est surnommée la planète rouge ?",
+      "options": ["Mars", "Vénus", "Jupiter", "Saturne"],
+      "correctAnswer": "Mars",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_16",
+      "question": "Quel est le gaz le plus abondant dans l'atmosphère terrestre ?",
+      "options": ["Azote", "Oxygène", "Argon", "Dioxyde de carbone"],
+      "correctAnswer": "Azote",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_17",
+      "question": "Combien de sens a l'être humain ?",
+      "options": ["5", "4", "6", "7"],
+      "correctAnswer": "5",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_18",
+      "question": "Quel est le plus grand organe du corps humain ?",
+      "options": ["La peau", "Le foie", "Le cerveau", "Les poumons"],
+      "correctAnswer": "La peau",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_19",
+      "question": "Quelle est la formule chimique du sel de table ?",
+      "options": ["NaCl", "KCl", "CaCl2", "MgCl2"],
+      "correctAnswer": "NaCl",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_easy_20",
+      "question": "Combien de lunes a la Terre ?",
+      "options": ["1", "2", "0", "3"],
+      "correctAnswer": "1",
+      "category": "Science",
+      "difficulty": "easy"
+    },
+    {
+      "id": "sci_medium_1",
+      "question": "Quelle est la théorie qui explique l'origine de l'univers ?",
+      "options": ["Le Big Bang", "La théorie des cordes", "L'évolution", "La relativité"],
+      "correctAnswer": "Le Big Bang",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_2",
+      "question": "Quel scientifique a découvert la pénicilline ?",
+      "options": ["Alexander Fleming", "Louis Pasteur", "Marie Curie", "Albert Einstein"],
+      "correctAnswer": "Alexander Fleming",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_3",
+      "question": "Quelle est la particule subatomique chargée négativement ?",
+      "options": ["L'électron", "Le proton", "Le neutron", "Le photon"],
+      "correctAnswer": "L'électron",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_4",
+      "question": "Quel est le nom du processus par lequel les plantes produisent leur nourriture ?",
+      "options": ["La photosynthèse", "La respiration", "La fermentation", "L'osmose"],
+      "correctAnswer": "La photosynthèse",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_5",
+      "question": "Quelle est la constante gravitationnelle universelle approximative ?",
+      "options": ["6,67 × 10⁻¹¹ N·m²/kg²", "9,81 m/s²", "3 × 10⁸ m/s", "1,6 × 10⁻¹⁹ C"],
+      "correctAnswer": "6,67 × 10⁻¹¹ N·m²/kg²",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_6",
+      "question": "Quel est le nom de la couche de l'atmosphère où se trouve la couche d'ozone ?",
+      "options": ["La stratosphère", "La troposphère", "La mésosphère", "La thermosphère"],
+      "correctAnswer": "La stratosphère",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_7",
+      "question": "Combien de temps met la lumière du Soleil pour atteindre la Terre ?",
+      "options": ["8 minutes", "1 minute", "15 minutes", "30 minutes"],
+      "correctAnswer": "8 minutes",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_8",
+      "question": "Quel est le nom du processus de division cellulaire qui produit des gamètes ?",
+      "options": ["La méiose", "La mitose", "La cytokinèse", "L'apoptose"],
+      "correctAnswer": "La méiose",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_9",
+      "question": "Quelle est la molécule porteuse de l'information génétique ?",
+      "options": ["L'ADN", "L'ARN", "Les protéines", "Les lipides"],
+      "correctAnswer": "L'ADN",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_10",
+      "question": "Quel est le pH d'une solution neutre ?",
+      "options": ["7", "0", "14", "10"],
+      "correctAnswer": "7",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_11",
+      "question": "Quelle est la force qui maintient les planètes en orbite autour du Soleil ?",
+      "options": ["La gravité", "Le magnétisme", "La force nucléaire", "La force électrique"],
+      "correctAnswer": "La gravité",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_12",
+      "question": "Quel est le nom de la première loi de Newton ?",
+      "options": ["La loi d'inertie", "La loi de l'action-réaction", "La loi de la gravitation", "La loi de la conservation"],
+      "correctAnswer": "La loi d'inertie",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_13",
+      "question": "Quelle est la température du zéro absolu ?",
+      "options": ["-273,15°C", "-100°C", "0°C", "-200°C"],
+      "correctAnswer": "-273,15°C",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_14",
+      "question": "Quel est le nom du processus par lequel l'eau passe de l'état liquide à l'état gazeux ?",
+      "options": ["L'évaporation", "La condensation", "La sublimation", "La fusion"],
+      "correctAnswer": "L'évaporation",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_15",
+      "question": "Quelle est la vitesse du son dans l'air à 20°C ?",
+      "options": ["343 m/s", "300 m/s", "400 m/s", "500 m/s"],
+      "correctAnswer": "343 m/s",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_16",
+      "question": "Quel est le nom de la théorie d'Einstein sur la gravité ?",
+      "options": ["La relativité générale", "La relativité restreinte", "La mécanique quantique", "La théorie des cordes"],
+      "correctAnswer": "La relativité générale",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_17",
+      "question": "Combien d'atomes de carbone y a-t-il dans une molécule de glucose ?",
+      "options": ["6", "5", "7", "8"],
+      "correctAnswer": "6",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_18",
+      "question": "Quel est le nom de la protéine qui transporte l'oxygène dans le sang ?",
+      "options": ["L'hémoglobine", "L'insuline", "Le collagène", "La kératine"],
+      "correctAnswer": "L'hémoglobine",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_19",
+      "question": "Quelle est la durée d'une année sur Mars ?",
+      "options": ["687 jours terrestres", "365 jours terrestres", "500 jours terrestres", "800 jours terrestres"],
+      "correctAnswer": "687 jours terrestres",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_medium_20",
+      "question": "Quel est le nom du phénomène où la lumière change de direction en passant d'un milieu à un autre ?",
+      "options": ["La réfraction", "La réflexion", "La diffraction", "L'interférence"],
+      "correctAnswer": "La réfraction",
+      "category": "Science",
+      "difficulty": "medium"
+    },
+    {
+      "id": "sci_hard_1",
+      "question": "Quelle est la constante de Planck ?",
+      "options": ["6,626 × 10⁻³⁴ J·s", "1,38 × 10⁻²³ J/K", "8,85 × 10⁻¹² F/m", "9,11 × 10⁻³¹ kg"],
+      "correctAnswer": "6,626 × 10⁻³⁴ J·s",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_2",
+      "question": "Quel est le nom du principe qui stipule qu'on ne peut pas connaître simultanément la position et la vitesse d'une particule ?",
+      "options": ["Le principe d'incertitude de Heisenberg", "Le principe de Pauli", "Le principe de superposition", "Le principe d'équivalence"],
+      "correctAnswer": "Le principe d'incertitude de Heisenberg",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_3",
+      "question": "Quelle est la masse du boson de Higgs ?",
+      "options": ["125 GeV/c²", "91 GeV/c²", "173 GeV/c²", "80 GeV/c²"],
+      "correctAnswer": "125 GeV/c²",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_4",
+      "question": "Quel est le nom de l'équation qui décrit l'évolution temporelle d'un système quantique ?",
+      "options": ["L'équation de Schrödinger", "L'équation de Maxwell", "L'équation de Dirac", "L'équation de Klein-Gordon"],
+      "correctAnswer": "L'équation de Schrödinger",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_5",
+      "question": "Quelle est la température de surface du Soleil ?",
+      "options": ["5 778 K", "10 000 K", "3 000 K", "15 000 K"],
+      "correctAnswer": "5 778 K",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_6",
+      "question": "Quel est le nom du phénomène où deux particules restent liées quantiquement même à grande distance ?",
+      "options": ["L'intrication quantique", "La superposition", "La décohérence", "La téléportation"],
+      "correctAnswer": "L'intrication quantique",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_7",
+      "question": "Quelle est la demi-vie du carbone-14 ?",
+      "options": ["5 730 ans", "10 000 ans", "1 000 ans", "50 000 ans"],
+      "correctAnswer": "5 730 ans",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_8",
+      "question": "Quel est le nom de la particule médiatrice de la force nucléaire forte ?",
+      "options": ["Le gluon", "Le photon", "Le boson W", "Le graviton"],
+      "correctAnswer": "Le gluon",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_9",
+      "question": "Quelle est la constante de Boltzmann ?",
+      "options": ["1,38 × 10⁻²³ J/K", "6,626 × 10⁻³⁴ J·s", "8,314 J/(mol·K)", "6,022 × 10²³ mol⁻¹"],
+      "correctAnswer": "1,38 × 10⁻²³ J/K",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_10",
+      "question": "Quel est le nom du processus par lequel les étoiles produisent de l'énergie ?",
+      "options": ["La fusion nucléaire", "La fission nucléaire", "La combustion", "La radioactivité"],
+      "correctAnswer": "La fusion nucléaire",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_11",
+      "question": "Quelle est la distance moyenne entre la Terre et le Soleil ?",
+      "options": ["149,6 millions de km", "100 millions de km", "200 millions de km", "250 millions de km"],
+      "correctAnswer": "149,6 millions de km",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_12",
+      "question": "Quel est le nom de la théorie qui unifie la mécanique quantique et la relativité restreinte ?",
+      "options": ["La théorie quantique des champs", "La théorie des cordes", "La gravité quantique", "La supersymétrie"],
+      "correctAnswer": "La théorie quantique des champs",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_13",
+      "question": "Quelle est la charge élémentaire d'un électron ?",
+      "options": ["-1,602 × 10⁻¹⁹ C", "-1,0 C", "-1,6 C", "-1,602 × 10⁻²⁰ C"],
+      "correctAnswer": "-1,602 × 10⁻¹⁹ C",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_14",
+      "question": "Quel est le nom du paradoxe qui illustre les problèmes d'interprétation de la mécanique quantique avec un chat ?",
+      "options": ["Le chat de Schrödinger", "Le démon de Maxwell", "Le paradoxe EPR", "Le paradoxe de Zénon"],
+      "correctAnswer": "Le chat de Schrödinger",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_15",
+      "question": "Quelle est la masse de l'électron ?",
+      "options": ["9,109 × 10⁻³¹ kg", "1,673 × 10⁻²⁷ kg", "1,0 kg", "9,109 × 10⁻²⁸ kg"],
+      "correctAnswer": "9,109 × 10⁻³¹ kg",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_16",
+      "question": "Quel est le nom de la limite au-delà de laquelle rien ne peut s'échapper d'un trou noir ?",
+      "options": ["L'horizon des événements", "La singularité", "L'ergosphère", "Le disque d'accrétion"],
+      "correctAnswer": "L'horizon des événements",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_17",
+      "question": "Quelle est la constante de structure fine ?",
+      "options": ["1/137", "1/100", "1/200", "1/50"],
+      "correctAnswer": "1/137",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_18",
+      "question": "Quel est le nom du phénomène où un photon peut se comporter comme une particule et une onde ?",
+      "options": ["La dualité onde-particule", "L'effet photoélectrique", "L'effet Compton", "La diffraction"],
+      "correctAnswer": "La dualité onde-particule",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_19",
+      "question": "Quelle est la température du fond diffus cosmologique ?",
+      "options": ["2,725 K", "3 K", "1 K", "5 K"],
+      "correctAnswer": "2,725 K",
+      "category": "Science",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sci_hard_20",
+      "question": "Quel est le nom de la particule hypothétique qui pourrait expliquer la matière noire ?",
+      "options": ["Le WIMP", "Le neutrino", "Le photon", "Le quark"],
+      "correctAnswer": "Le WIMP",
+      "category": "Science",
+      "difficulty": "hard"
+    }
+  ]
+}
+
